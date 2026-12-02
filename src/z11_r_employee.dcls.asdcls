@@ -1,0 +1,11 @@
+@EndUserText.label: 'Access Control for Employee data'
+@MappingRole: true
+define role Z11_R_EMPLOYEE {
+    grant 
+        select
+            on
+                Z11_R_EMPLOYEE
+                    where
+                        ( DepartmentId ) = aspect pfcg_auth(Z11DEPMENT,Z11DPT_AUT ,ACTVT = '03');
+                       
+}
